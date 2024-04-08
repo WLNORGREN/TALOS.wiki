@@ -1,0 +1,1 @@
+All schematics in this repository were created with KiCad, an open source linux software suite.  They are in .kicad_sch format
